@@ -1,0 +1,14 @@
+geopandas>=0.14
+rasterio>=1.3
+xarray>=2024.0
+rioxarray>=0.15
+shapely>=2.0
+pyproj>=3.6
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+folium>=0.16
+leafmap>=0.30
+geemap>=0.32
+scikit-learn>=1.4
+whitebox>=2.3
